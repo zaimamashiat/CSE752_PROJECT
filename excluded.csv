@@ -1,0 +1,192 @@
+line_id,doc_id,page_id,source,image_name,drop_reason
+R00011,D01,R01505,printed book (scan),Aguner_Chamak_Page07_to_Page29_Aguner_Chamak_Page07_to_Page29_Page_02_line_28,duplicate crop of R00001
+R00014,D01,R01505,printed book (scan),Aguner_Chamak_Page07_to_Page29_Aguner_Chamak_Page07_to_Page29_Page_02_line_32,duplicate crop of R00004
+R00015,D01,R01505,printed book (scan),Aguner_Chamak_Page07_to_Page29_Aguner_Chamak_Page07_to_Page29_Page_02_line_33,duplicate crop of R00002
+R00021,D02,R01506,printed book (scan),Asun_Mangoliker_Pathe_Page10_to_Page36_Asun_Mangoliker_Pathe_Page10_to_Page36_Page_04_line_14,duplicate crop of R00020
+R00023,D02,R01506,printed book (scan),Asun_Mangoliker_Pathe_Page10_to_Page36_Asun_Mangoliker_Pathe_Page10_to_Page36_Page_04_line_17,duplicate crop of R00034
+R00025,D02,R01506,printed book (scan),Asun_Mangoliker_Pathe_Page10_to_Page36_Asun_Mangoliker_Pathe_Page10_to_Page36_Page_04_line_19,duplicate crop of R00036
+R00028,D02,R01506,printed book (scan),Asun_Mangoliker_Pathe_Page10_to_Page36_Asun_Mangoliker_Pathe_Page10_to_Page36_Page_04_line_21,duplicate crop of R00034
+R00029,D02,R01506,printed book (scan),Asun_Mangoliker_Pathe_Page10_to_Page36_Asun_Mangoliker_Pathe_Page10_to_Page36_Page_04_line_22,duplicate crop of R00019
+R00030,D02,R01506,printed book (scan),Asun_Mangoliker_Pathe_Page10_to_Page36_Asun_Mangoliker_Pathe_Page10_to_Page36_Page_04_line_24,duplicate crop of R00017
+R00033,D02,R01506,printed book (scan),Asun_Mangoliker_Pathe_Page10_to_Page36_Asun_Mangoliker_Pathe_Page10_to_Page36_Page_04_line_29,duplicate crop of R00026
+R00044,D03,R01507,printed book (scan),Bibekhin_Last_Page20_Bibekhin_Last_Page20_Page_13_line_17,duplicate crop of R00037
+R00065,D04,R01508,printed book (scan),Bokar_Buddhi_Kena_Page36_to_Page52_Bokar_Buddhi_Kena_Page36_to_Page52_Page_11_line_28,duplicate crop of R00059
+R00080,D11,R01510,printed book (scan),Class_8-Bangladesh_O_Bissho_Porichoy_Page137_to_Page152_Class_8-Bangladesh_O_Bissho_Porichoy_Page137_to_Page152_Page_15_line_4,multi_line
+R00092,D07,R01511,printed book (scan),Class_8_Charu_O_Karu_Page6_to_Page33_Class_8_Charu_O_Karu_Page6_to_Page33_Page_15_line_38,duplicate crop of R00086
+R00098,D07,R01511,printed book (scan),Class_8_Charu_O_Karu_Page6_to_Page33_Class_8_Charu_O_Karu_Page6_to_Page33_Page_15_line_9,duplicate crop of R00096
+R00106,D08,R01512,printed book (scan),Class_8_Garhostho_Biggan_Page14_to_Page40_Class_8_Garhostho_Biggan_Page14_to_Page40_Page_05_line_22,duplicate crop of R00103
+R00108,D08,R01512,printed book (scan),Class_8_Garhostho_Biggan_Page14_to_Page40_Class_8_Garhostho_Biggan_Page14_to_Page40_Page_05_line_24,duplicate crop of R00107
+R00110,D08,R01512,printed book (scan),Class_8_Garhostho_Biggan_Page14_to_Page40_Class_8_Garhostho_Biggan_Page14_to_Page40_Page_05_line_28,duplicate crop of R00118
+R00111,D08,R01512,printed book (scan),Class_8_Garhostho_Biggan_Page14_to_Page40_Class_8_Garhostho_Biggan_Page14_to_Page40_Page_05_line_29,duplicate crop of R00104
+R00114,D08,R01512,printed book (scan),Class_8_Garhostho_Biggan_Page14_to_Page40_Class_8_Garhostho_Biggan_Page14_to_Page40_Page_05_line_31,duplicate crop of R00116
+R00115,D08,R01512,printed book (scan),Class_8_Garhostho_Biggan_Page14_to_Page40_Class_8_Garhostho_Biggan_Page14_to_Page40_Page_05_line_32,duplicate crop of R00099
+R00119,D09,R01513,printed book (scan),Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Page_17_line_12,multi_line
+R00123,D09,R01513,printed book (scan),Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Page_17_line_22,duplicate crop of R00128
+R00125,D09,R01513,printed book (scan),Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Page_17_line_25,multi_line
+R00129,D09,R01513,printed book (scan),Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Class_8_Islam_O_Noitik_Shikkha_Page7_to_Page25_Page_17_line_47,multi_line
+R00140,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_1,multi_line
+R00143,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_19,multi_line
+R00144,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_20,multi_line
+R00145,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_22,multi_line
+R00146,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_23,multi_line
+R00147,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_24,multi_line
+R00148,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_25,multi_line
+R00151,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_7,multi_line
+R00153,D10,R01515,printed book (scan),Class_8_Sahitto_Konika_Page80_to_Page136_Class_8_Sahitto_Konika_Page80_to_Page136_Page_01_line_9,multi_line
+R00161,D12,R01516,printed book (scan),Golpo_Monjori_Page16_to_Page31_Golpo_Monjori_Page16_to_Page31_Page_14_line_22,duplicate crop of R00167
+R00180,D13,R01517,printed book (scan),Kabil_Kohokafi_Page79_to_Page105_Kabil_Kohokafi_Page79_to_Page105_Page_10_line_17,duplicate crop of R00178
+R00185,D13,R01517,printed book (scan),Kabil_Kohokafi_Page79_to_Page105_Kabil_Kohokafi_Page79_to_Page105_Page_10_line_25,duplicate crop of R00173
+R00203,D14,R01518,printed book (scan),Khelar_Kotha_Kothar_Khela_Page174_to_Page194_Khelar_Kotha_Kothar_Khela_Page174_to_Page194_Page_10_line_29,duplicate crop of R00208
+R00219,D15,R01519,printed book (scan),Litu_Brittanta_Page45_to_Page65_Litu_Brittanta_Page45_to_Page65_Page_18_line_26,duplicate crop of R00223
+R00220,D15,R01519,printed book (scan),Litu_Brittanta_Page45_to_Page65_Litu_Brittanta_Page45_to_Page65_Page_18_line_28,duplicate crop of R00224
+R00278,D20,R01524,printed book (scan),Physics_SSC_Page12_to_Page32_Physics_SSC_Page12_to_Page32_Page_13_line_14,duplicate crop of R00288
+R00279,D20,R01524,printed book (scan),Physics_SSC_Page12_to_Page32_Physics_SSC_Page12_to_Page32_Page_13_line_18,duplicate crop of R00290
+R00282,D20,R01524,printed book (scan),Physics_SSC_Page12_to_Page32_Physics_SSC_Page12_to_Page32_Page_13_line_29,duplicate crop of R00290
+R00283,D20,R01524,printed book (scan),Physics_SSC_Page12_to_Page32_Physics_SSC_Page12_to_Page32_Page_13_line_30,duplicate crop of R00281
+R00284,D20,R01524,printed book (scan),Physics_SSC_Page12_to_Page32_Physics_SSC_Page12_to_Page32_Page_13_line_35,duplicate crop of R00290
+R00285,D20,R01524,printed book (scan),Physics_SSC_Page12_to_Page32_Physics_SSC_Page12_to_Page32_Page_13_line_39,duplicate crop of R00289
+R00286,D20,R01524,printed book (scan),Physics_SSC_Page12_to_Page32_Physics_SSC_Page12_to_Page32_Page_13_line_40,duplicate crop of R00289
+R00303,D23,R01526,printed book (scan),Sathronga_Rupkatha_Page16_to_Page31_Sathronga_Rupkatha_Page16_to_Page31_Page_11_line_34,duplicate crop of R00300
+R00304,D23,R01526,printed book (scan),Sathronga_Rupkatha_Page16_to_Page31_Sathronga_Rupkatha_Page16_to_Page31_Page_11_line_39,duplicate crop of R00294
+R00306,D23,R01526,printed book (scan),Sathronga_Rupkatha_Page16_to_Page31_Sathronga_Rupkatha_Page16_to_Page31_Page_11_line_41,multi_line
+R00307,D23,R01526,printed book (scan),Sathronga_Rupkatha_Page16_to_Page31_Sathronga_Rupkatha_Page16_to_Page31_Page_11_line_43,duplicate crop of R00297
+R00308,D23,R01526,printed book (scan),Sathronga_Rupkatha_Page16_to_Page31_Sathronga_Rupkatha_Page16_to_Page31_Page_11_line_44,duplicate crop of R00301
+R00317,D24,R01527,printed book (scan),Sopno_Bastobotar_Golpo_Page09_to_Page29_Sopno_Bastobotar_Golpo_Page09_to_Page29_Page_08_line_23,duplicate crop of R00313
+R00319,D24,R01527,printed book (scan),Sopno_Bastobotar_Golpo_Page09_to_Page29_Sopno_Bastobotar_Golpo_Page09_to_Page29_Page_08_line_26,no_text
+R00321,D24,R01527,printed book (scan),Sopno_Bastobotar_Golpo_Page09_to_Page29_Sopno_Bastobotar_Golpo_Page09_to_Page29_Page_08_line_31,duplicate crop of R00322
+R00324,D24,R01527,printed book (scan),Sopno_Bastobotar_Golpo_Page09_to_Page29_Sopno_Bastobotar_Golpo_Page09_to_Page29_Page_08_line_7,duplicate crop of R00318
+R00358,D26,page_0_2,printed book (novel crop),page_0_2_crop_0,Unclear
+R00359,D26,page_0_2,printed book (novel crop),page_0_2_crop_1,Unclear
+R00375,D26,page_14_2,printed book (novel crop),page_14_2_crop_25,duplicate crop of R00373
+R00376,D26,page_14_2,printed book (novel crop),page_14_2_crop_3,duplicate crop of R00371
+R00399,D26,page_15_2,printed book (novel crop),page_15_2_crop_7,duplicate crop of R00393
+R00406,D26,page_16_2,printed book (novel crop),page_16_2_crop_12,duplicate crop of R00411
+R00416,D26,page_16_2,printed book (novel crop),page_16_2_crop_6,duplicate crop of R00413
+R00432,D26,page_17_2,printed book (novel crop),page_17_2_crop_20,duplicate crop of R00426
+R00435,D26,page_17_2,printed book (novel crop),page_17_2_crop_23,duplicate crop of R00434
+R00437,D26,page_17_2,printed book (novel crop),page_17_2_crop_25,duplicate crop of R00431
+R00449,D26,page_18_2,printed book (novel crop),page_18_2_crop_17,duplicate crop of R00456
+R00502,D26,page_23_2,printed book (novel crop),page_23_2_crop_15,duplicate crop of R00509
+R00557,D26,page_28_2,printed book (novel crop),page_28_2_crop_14,duplicate crop of R00556
+R00559,D26,page_28_2,printed book (novel crop),page_28_2_crop_17,duplicate crop of R00561
+R00564,D26,page_28_2,printed book (novel crop),page_28_2_crop_23,duplicate crop of R00555
+R00582,D26,page_29_2,printed book (novel crop),page_29_2_crop_23,duplicate crop of R00584
+R00595,D26,page_30_2,printed book (novel crop),page_30_2_crop_14,duplicate crop of R00606
+R00654,D26,page_35_2,printed book (novel crop),page_35_2_crop_22,duplicate crop of R00660
+R00656,D26,page_35_2,printed book (novel crop),page_35_2_crop_24,duplicate crop of R00644
+R00672,D26,page_36_2,printed book (novel crop),page_36_2_crop_21,duplicate crop of R00671
+R00692,D26,page_40_2,printed book (novel crop),page_40_2_crop_22,duplicate crop of R00696
+R00714,D26,page_41_2,printed book (novel crop),page_41_2_crop_25,duplicate crop of R00713
+R00716,D26,page_41_2,printed book (novel crop),page_41_2_crop_27,duplicate crop of R00701
+R00721,D26,page_41_2,printed book (novel crop),page_41_2_crop_8,duplicate crop of R00710
+R00728,D26,page_44_2,printed book (novel crop),page_44_2_crop_15,duplicate crop of R00727
+R00735,D26,page_44_2,printed book (novel crop),page_44_2_crop_22,multi_line
+R00737,D26,page_44_2,printed book (novel crop),page_44_2_crop_24,duplicate crop of R00743
+R00742,D26,page_44_2,printed book (novel crop),page_44_2_crop_8,duplicate crop of R00725
+R00756,D26,page_46_2,printed book (novel crop),page_46_2_crop_25,duplicate crop of R00746
+R00780,D26,page_48_2,printed book (novel crop),page_48_2_crop_9,duplicate crop of R00770
+R00786,D26,page_49_2,printed book (novel crop),page_49_2_crop_16,duplicate crop of R00782
+R00792,D26,page_49_2,printed book (novel crop),page_49_2_crop_22,duplicate crop of R00785
+R00892,D26,page_55_2,printed book (novel crop),page_55_2_crop_17,duplicate crop of R00889
+R00899,D26,page_55_2,printed book (novel crop),page_55_2_crop_25,duplicate crop of R00894
+R00911,D26,page_56_2,printed book (novel crop),page_56_2_crop_16,duplicate crop of R00914
+R00917,D26,page_56_2,printed book (novel crop),page_56_2_crop_21,duplicate crop of R00907
+R00937,D26,page_57_2,printed book (novel crop),page_57_2_crop_20,duplicate crop of R00933
+R00943,D26,page_57_2,printed book (novel crop),page_57_2_crop_8,duplicate crop of R00930
+R00949,D26,page_59_2,printed book (novel crop),page_59_2_crop_13,duplicate crop of R00959
+R00990,D26,page_61_2,printed book (novel crop),page_61_2_crop_16,duplicate crop of R00993
+R00994,D26,page_61_2,printed book (novel crop),page_61_2_crop_20,duplicate crop of R00993
+R01013,D26,page_62_2,printed book (novel crop),page_62_2_crop_20,duplicate crop of R01010
+R01016,D26,page_62_2,printed book (novel crop),page_62_2_crop_23,duplicate crop of R01011
+R01018,D26,page_62_2,printed book (novel crop),page_62_2_crop_25,duplicate crop of R01009
+R01019,D26,page_62_2,printed book (novel crop),page_62_2_crop_26,duplicate crop of R01015
+R01036,D26,page_63_2,printed book (novel crop),page_63_2_crop_21,duplicate crop of R01040
+R01048,D26,page_8_2,printed book (novel crop),page_8_2_crop_17,duplicate crop of R01047
+R01052,D26,page_8_2,printed book (novel crop),page_8_2_crop_20,duplicate crop of R01055
+R01056,D26,page_8_2,printed book (novel crop),page_8_2_crop_26,duplicate crop of R01054
+R01057,D26,page_8_2,printed book (novel crop),page_8_2_crop_27,duplicate crop of R01050
+R01058,D26,page_8_2,printed book (novel crop),page_8_2_crop_28,duplicate crop of R01055
+R01080,D05,R01530,printed book (phone photo),photo_10_2025-10-17_21-31-03_corrected_line_30,duplicate crop of R01074
+R01086,D05,R01531,printed book (phone photo),photo_11_2025-10-17_21-31-03_corrected_line_13,duplicate crop of R01084
+R01088,D05,R01531,printed book (phone photo),photo_11_2025-10-17_21-31-03_corrected_line_19,multi_line
+R01096,D05,R01531,printed book (phone photo),photo_11_2025-10-17_21-31-03_corrected_line_35,multi_line
+R01097,D05,R01531,printed book (phone photo),photo_11_2025-10-17_21-31-03_corrected_line_39,duplicate crop of R01093
+R01099,D05,R01531,printed book (phone photo),photo_11_2025-10-17_21-31-03_corrected_line_44,multi_line
+R01105,D05,R01532,printed book (phone photo),photo_12_2025-10-17_21-31-03_corrected_line_14,duplicate crop of R01114
+R01108,D05,R01532,printed book (phone photo),photo_12_2025-10-17_21-31-03_corrected_line_21,duplicate crop of R01107
+R01109,D05,R01532,printed book (phone photo),photo_12_2025-10-17_21-31-03_corrected_line_24,duplicate crop of R01104
+R01111,D05,R01532,printed book (phone photo),photo_12_2025-10-17_21-31-03_corrected_line_28,duplicate crop of R01113
+R01127,D05,R01533,printed book (phone photo),photo_17_2025-10-17_21-31-03_corrected_line_25,duplicate crop of R01123
+R01128,D05,R01533,printed book (phone photo),photo_17_2025-10-17_21-31-03_corrected_line_27,duplicate crop of R01126
+R01129,D05,R01533,printed book (phone photo),photo_17_2025-10-17_21-31-03_corrected_line_30,duplicate crop of R01125
+R01131,D05,R01533,printed book (phone photo),photo_17_2025-10-17_21-31-03_corrected_line_33,duplicate crop of R01120
+R01140,D05,R01534,printed book (phone photo),photo_1_2025-10-17_21-31-03_corrected_line_18,duplicate crop of R01137
+R01152,D05,R01534,printed book (phone photo),photo_1_2025-10-17_21-31-03_corrected_line_8,duplicate crop of R01148
+R01153,D05,R01534,printed book (phone photo),photo_1_2025-10-17_21-31-03_corrected_line_9,duplicate crop of R01144
+R01159,D17,R01535,printed book (phone photo),photo_20_2025-10-17_21-31-03_corrected_line_15,multi_line
+R01189,D17,R01536,printed book (phone photo),photo_22_2025-10-17_21-31-03_corrected_line_32,duplicate crop of R01181
+R01191,D17,R01536,printed book (phone photo),photo_22_2025-10-17_21-31-03_corrected_line_7,duplicate crop of R01186
+R01221,D05,R01538,printed book (phone photo),photo_2_2025-10-17_21-31-03_corrected_line_31,duplicate crop of R01219
+R01224,D05,R01538,printed book (phone photo),photo_2_2025-10-17_21-31-03_corrected_line_35,duplicate crop of R01213
+R01225,D05,R01538,printed book (phone photo),photo_2_2025-10-17_21-31-03_corrected_line_37,duplicate crop of R01215
+R01240,D17,R01539,printed book (phone photo),photo_31_2025-10-17_21-31-03_corrected_line_22,multi_line
+R01241,D17,R01539,printed book (phone photo),photo_31_2025-10-17_21-31-03_corrected_line_25,multi_line
+R01242,D17,R01539,printed book (phone photo),photo_31_2025-10-17_21-31-03_corrected_line_27,multi_line
+R01252,D27,R01540,printed book (phone photo),photo_32_2025-10-17_21-31-03_corrected_line_11,multi_line
+R01253,D27,R01540,printed book (phone photo),photo_32_2025-10-17_21-31-03_corrected_line_12,multi_line
+R01254,D27,R01540,printed book (phone photo),photo_32_2025-10-17_21-31-03_corrected_line_2,multi_line
+R01256,D27,R01540,printed book (phone photo),photo_32_2025-10-17_21-31-03_corrected_line_4,multi_line
+R01258,D27,R01540,printed book (phone photo),photo_32_2025-10-17_21-31-03_corrected_line_7,multi_line
+R01259,D27,R01540,printed book (phone photo),photo_32_2025-10-17_21-31-03_corrected_line_8,multi_line
+R01260,D27,R01540,printed book (phone photo),photo_32_2025-10-17_21-31-03_corrected_line_9,multi_line
+R01262,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_12,multi_line
+R01268,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_23,multi_line
+R01269,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_24,multi_line
+R01270,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_25,multi_line
+R01271,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_26,multi_line
+R01273,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_28,multi_line
+R01275,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_3,multi_line
+R01276,D27,R01541,printed book (phone photo),photo_33_2025-10-17_21-31-03_corrected_line_7,multi_line
+R01281,D27,R01542,printed book (phone photo),photo_36_2025-10-17_21-31-03_corrected_line_14,multi_line
+R01282,D27,R01542,printed book (phone photo),photo_36_2025-10-17_21-31-03_corrected_line_15,multi_line
+R01283,D27,R01542,printed book (phone photo),photo_36_2025-10-17_21-31-03_corrected_line_18,duplicate crop of R01286
+R01295,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_10,multi_line
+R01296,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_12,multi_line
+R01297,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_13,multi_line
+R01298,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_14,multi_line
+R01300,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_23,multi_line
+R01301,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_26,multi_line
+R01302,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_27,multi_line
+R01303,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_28,multi_line
+R01304,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_29,multi_line
+R01305,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_30,multi_line
+R01307,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_33,multi_line
+R01308,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_35,multi_line
+R01309,D27,R01543,printed book (phone photo),photo_38_2025-10-17_21-31-03_corrected_line_36,multi_line
+R01317,D27,R01544,printed book (phone photo),photo_39_2025-10-17_21-31-03_corrected_line_18,duplicate crop of R01320
+R01332,D27,R01545,printed book (phone photo),photo_40_2025-10-17_21-31-03_corrected_line_10,multi_line
+R01336,D27,R01545,printed book (phone photo),photo_40_2025-10-17_21-31-03_corrected_line_14,multi_line
+R01339,D27,R01545,printed book (phone photo),photo_40_2025-10-17_21-31-03_corrected_line_17,duplicate crop of R01337
+R01341,D27,R01545,printed book (phone photo),photo_40_2025-10-17_21-31-03_corrected_line_19,duplicate crop of R01337
+R01350,D27,R01545,printed book (phone photo),photo_40_2025-10-17_21-31-03_corrected_line_9,multi_line
+R01364,D21,R01547,printed book (phone photo),photo_43_2025-10-17_21-31-03_corrected_line_10,duplicate crop of R01367
+R01369,D21,R01547,printed book (phone photo),photo_43_2025-10-17_21-31-03_corrected_line_18,duplicate crop of R01363
+R01383,D21,R01548,printed book (phone photo),photo_44_2025-10-17_21-31-03_corrected_line_14,multi_line
+R01405,D21,R01549,printed book (phone photo),photo_46_2025-10-17_21-31-03_corrected_line_28,duplicate crop of R01407
+R01409,D21,R01549,printed book (phone photo),photo_46_2025-10-17_21-31-03_corrected_line_33,duplicate crop of R01397
+R01410,D21,R01549,printed book (phone photo),photo_46_2025-10-17_21-31-03_corrected_line_34,duplicate crop of R01407
+R01415,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_11,multi_line
+R01422,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_20,multi_line
+R01425,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_26,multi_line
+R01427,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_28,multi_line
+R01428,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_29,multi_line
+R01431,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_4,multi_line
+R01433,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_7,multi_line
+R01434,D21,R01550,printed book (phone photo),photo_47_2025-10-17_21-31-03_corrected_line_9,multi_line
+R01455,D05,R01552,printed book (phone photo),photo_6_2025-10-17_21-31-03_corrected_line_13,duplicate crop of R01464
+R01463,D05,R01552,printed book (phone photo),photo_6_2025-10-17_21-31-03_corrected_line_23,duplicate crop of R01457
+R01465,D05,R01552,printed book (phone photo),photo_6_2025-10-17_21-31-03_corrected_line_27,duplicate crop of R01469
+R01466,D05,R01552,printed book (phone photo),photo_6_2025-10-17_21-31-03_corrected_line_28,duplicate crop of R01458
+R01483,D05,R01553,printed book (phone photo),photo_7_2025-10-17_21-31-03_corrected_line_37,duplicate crop of R01475
+R01498,D05,R01554,printed book (phone photo),photo_9_2025-10-17_21-31-03_corrected_line_34,duplicate crop of R01489
+R01502,D05,R01554,printed book (phone photo),photo_9_2025-10-17_21-31-03_corrected_line_43,duplicate crop of R01495
